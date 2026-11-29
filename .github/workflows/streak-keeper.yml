@@ -9,7 +9,7 @@ on:
 
 jobs:
   login:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     environment: ENCRYPTION_KEY
     steps:
       - name: Checkout code
